@@ -55,3 +55,7 @@ The rendered name is sanitized before use: the characters `\ / : * ? " < > |` be
 ## Development
 
 Build, test and implementation notes are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## License
+
+Released under the [MIT License](LICENSE).
