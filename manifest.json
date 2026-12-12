@@ -1,0 +1,9 @@
+{
+	"id": "custom-new-file",
+	"name": "Custom New File Name",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.0",
+	"description": "Generates the default file name for new Markdown notes from a template.",
+	"author": "rogerwang2008",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,24 @@
+{
+	"name": "custom-new-file",
+	"version": "1.0.0",
+	"description": "Obsidian plugin that generates the default file name for new Markdown notes.",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc --noEmit && node esbuild.config.mjs production",
+		"test": "node --test \"tests/*.test.ts\"",
+		"typecheck": "tsc --noEmit"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"esbuild": "^0.24.0",
+		"obsidian": "^1.16.0",
+		"typescript": "^5.7.0"
+	}
+}
