@@ -1,4 +1,4 @@
-# Custom New File Name
+# New Note Naming
 
 Gives Obsidian's "New note" a configurable default file name.
 
@@ -27,7 +27,7 @@ Obsidian names every new Markdown note "Untitled". This plugin steps in before t
    <vault>/.obsidian/plugins/custom-new-file/
    ```
 
-3. Restart Obsidian and enable **Custom New File Name** under **Settings → Community plugins**.
+3. Restart Obsidian and enable **New Note Naming** under **Settings → Community plugins**.
 
 ## Settings
 
